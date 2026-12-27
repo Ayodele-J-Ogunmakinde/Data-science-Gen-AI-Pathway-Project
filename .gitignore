@@ -5,7 +5,7 @@ __pycache__/
 *.joblib
 artifacts/
 data/
-Deliverable3/database/
+Deliverable3/database/database.py
 Deliverable4/
 Deliverable5/
 Deliverable2/MLSigmoid.py
